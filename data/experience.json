@@ -1,24 +1,25 @@
 {
-  "lastUpdated": "2026-11-08T05:09:47.540Z",
-  "resumeHash": "b80a14f8b0167ff002e78329afe71049ab54967c2263b5aeec256c4bf1308850",
+  "lastUpdated": "2026-12-16T05:45:56.215Z",
+  "resumeSlug": "software-engineer",
+  "resumeHash": "5cbc78785049f1bf158b50a7a8c9f604cd794c4f364cfb4838b2a493fa18c2e1",
   "experiences": [
     {
       "company": "Yuanta Securities Thailand",
       "role": "AI Product Engineer",
       "period": "August 2026 - Present",
-      "description": "Architected an enterprise multi-agent financial platform using LangGraph, FastAPI, PostgreSQL, and Neo4j, while establishing automated ETL pipelines and a 6-layer evaluation framework with Langfuse observability."
-    },
-    {
-      "company": "SCB",
-      "role": "AI Engineer & Automation Engineer",
-      "period": "June 2026 - July 2026",
-      "description": "Engineered and deployed an enterprise RAG chatbot and data pipelines using Python, Databricks, and Azure AI Search, alongside entity resolution algorithms and automated workflow routing."
+      "description": "Evaluated a multi-agent RAG platform and built a 10-tool MCP server, layout-aware PDF ingestion Airflow DAGs, and guardrail-enforced AI visual workflows using Python, FastAPI, and PostgreSQL."
     },
     {
       "company": "Pixelmath",
       "role": "Data Scientist",
       "period": "January 2026 - Present",
-      "description": "Spearheaded marketing analytics by building RFM customer segmentation models and cross-channel performance metrics from transaction and Meta ad data to optimize retention and budget allocation."
+      "description": "Developed RFM customer segmentation and cross-channel performance metrics from transaction and Meta advertising data to drive retention and budget decisions."
+    },
+    {
+      "company": "SCB",
+      "role": "AI Engineer & Automation Engineer",
+      "period": "June 2026 - July 2026",
+      "description": "Built an 11-step Databricks PySpark RAG pipeline for ESG documents, designed large-scale entity resolution for ~300M transaction records, and deployed production Power Automate workflows."
     }
   ],
   "jsonLd": {
@@ -33,13 +34,6 @@
     "alumniOf": [
       {
         "@type": "Organization",
-        "name": "Yuanta Securities Thailand",
-        "roleName": "AI Product Engineer",
-        "startDate": "2026-08",
-        "endDate": "Present"
-      },
-      {
-        "@type": "Organization",
         "name": "SCB",
         "roleName": "AI Engineer & Automation Engineer",
         "startDate": "2026-06",
@@ -47,10 +41,23 @@
       },
       {
         "@type": "Organization",
+        "name": "Chulalongkorn University",
+        "roleName": "Bachelor of Engineering in Computer Engineering",
+        "startDate": "2023-08",
+        "endDate": "2027-05"
+      },
+      {
+        "@type": "Organization",
         "name": "Pixelmath",
         "roleName": "Data Scientist",
         "startDate": "2026-01",
-        "endDate": "Present"
+        "endDate": "2026-08"
+      },
+      {
+        "@type": "Organization",
+        "name": "Yuanta Securities Thailand",
+        "roleName": "AI Product Engineer",
+        "startDate": "2026-08"
       }
     ]
   }
