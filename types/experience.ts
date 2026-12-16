@@ -15,6 +15,7 @@ export interface AlumniItem {
 
 export interface ExperienceData {
   lastUpdated: string;
+  resumeSlug?: string;
   resumeHash?: string;
   experiences: ExperienceItem[];
   jsonLd: {

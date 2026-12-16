@@ -35,7 +35,7 @@ jobs:
 
       - name: Run Resume Sync & Extraction
         env:
-          SUPABASE_RESUME_URL: ${{ secrets.SUPABASE_RESUME_URL || secrets.R2_RESUME_URL }}
+          RESUME_BASE_URL: ${{ secrets.RESUME_BASE_URL || vars.RESUME_BASE_URL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: "gemini-3.8-flash"
         run: |
@@ -52,10 +52,9 @@ jobs:
           title: "chore(resume): sync updated resume from Supabase Storage"
           body: |
             ## 📄 Resume Sync & AI Extraction Report
-            An updated `Resume.pdf` was detected on Supabase Storage.
+            An updated default resume was detected on Supabase Storage (`resumes/index.json` → `default`).
             
             ### 🛠️ Changes included:
-            - Synchronized `public/Resume.pdf`
             - Extracted new structured data into `data/experience.json` (powered by Gemini 3.8 Flash)
             - Updated SHA-256 hash cache in `data/resume-hash.txt`
             
