@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-16T05:45:56.215Z",
+  "lastUpdated": "2026-12-21T10:46:04.428Z",
   "resumeSlug": "software-engineer",
-  "resumeHash": "5cbc78785049f1bf158b50a7a8c9f604cd794c4f364cfb4838b2a493fa18c2e1",
+  "resumeHash": "f8871a56a56560740ec415bba525a18b8f4143cf981998c924567446c540034a",
   "experiences": [
     {
       "company": "Yuanta Securities Thailand",
       "role": "AI Product Engineer",
       "period": "August 2026 - Present",
-      "description": "Evaluated a multi-agent RAG platform and built a 10-tool MCP server, layout-aware PDF ingestion Airflow DAGs, and guardrail-enforced AI visual workflows using Python, FastAPI, and PostgreSQL."
+      "description": "Architected a 10-tool read-only Python Model Context Protocol (MCP) server for PostgreSQL achieving high benchmark answerability, and engineered containerized Airflow ETL ingestion pipelines with automated validation."
     },
     {
       "company": "Pixelmath",
       "role": "Data Scientist",
-      "period": "January 2026 - Present",
-      "description": "Developed RFM customer segmentation and cross-channel performance metrics from transaction and Meta advertising data to drive retention and budget decisions."
+      "period": "January 2026 - December 2026",
+      "description": "Built RFM customer segmentation models and cross-channel performance analytics using transaction and Meta advertising datasets to optimize retention."
     },
     {
       "company": "SCB",
       "role": "AI Engineer & Automation Engineer",
       "period": "June 2026 - July 2026",
-      "description": "Built an 11-step Databricks PySpark RAG pipeline for ESG documents, designed large-scale entity resolution for ~300M transaction records, and deployed production Power Automate workflows."
+      "description": "Engineered Databricks PySpark and Spark SQL data pipelines for Azure AI Search indexing, designed entity resolution systems for ~300M transaction records, and deployed automated Power Automate workflows."
     }
   ],
   "jsonLd": {
@@ -34,13 +34,6 @@
     "alumniOf": [
       {
         "@type": "Organization",
-        "name": "SCB",
-        "roleName": "AI Engineer & Automation Engineer",
-        "startDate": "2026-06",
-        "endDate": "2026-07"
-      },
-      {
-        "@type": "Organization",
         "name": "Chulalongkorn University",
         "roleName": "Bachelor of Engineering in Computer Engineering",
         "startDate": "2023-08",
@@ -48,16 +41,24 @@
       },
       {
         "@type": "Organization",
-        "name": "Pixelmath",
-        "roleName": "Data Scientist",
-        "startDate": "2026-01",
-        "endDate": "2026-08"
+        "name": "Yuanta Securities Thailand",
+        "roleName": "AI Product Engineer",
+        "startDate": "2026-08",
+        "endDate": "Present"
       },
       {
         "@type": "Organization",
-        "name": "Yuanta Securities Thailand",
-        "roleName": "AI Product Engineer",
-        "startDate": "2026-08"
+        "name": "Pixelmath",
+        "roleName": "Data Scientist",
+        "startDate": "2026-01",
+        "endDate": "2026-12"
+      },
+      {
+        "@type": "Organization",
+        "name": "SCB",
+        "roleName": "AI Engineer & Automation Engineer",
+        "startDate": "2026-06",
+        "endDate": "2026-07"
       }
     ]
   }
