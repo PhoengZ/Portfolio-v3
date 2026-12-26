@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-21T10:46:04.428Z",
+  "lastUpdated": "2026-12-26T04:28:21.582Z",
   "resumeSlug": "software-engineer",
-  "resumeHash": "f8871a56a56560740ec415bba525a18b8f4143cf981998c924567446c540034a",
+  "resumeHash": "09c79e408da90e15c5a127ff2ac62b5fbc9ca9f679f22aec59ac472fdaf59265",
   "experiences": [
     {
       "company": "Yuanta Securities Thailand",
       "role": "AI Product Engineer",
       "period": "August 2026 - Present",
-      "description": "Architected a 10-tool read-only Python Model Context Protocol (MCP) server for PostgreSQL achieving high benchmark answerability, and engineered containerized Airflow ETL ingestion pipelines with automated validation."
+      "description": "Architected a 10-tool read-only Python SQL MCP server, a dual-mode LiveKit voice runtime, and an Airflow ETL DAG with PostgreSQL/pgvector. Evaluated LangGraph and Neo4j architectures, optimizing query answerability and API throughput."
     },
     {
       "company": "Pixelmath",
       "role": "Data Scientist",
       "period": "January 2026 - December 2026",
-      "description": "Built RFM customer segmentation models and cross-channel performance analytics using transaction and Meta advertising datasets to optimize retention."
+      "description": "Built RFM customer segmentation models and cross-channel attribution pipelines from transaction and Meta advertising datasets to guide retention analysis and marketing budget allocation."
     },
     {
       "company": "SCB",
       "role": "AI Engineer & Automation Engineer",
       "period": "June 2026 - July 2026",
-      "description": "Engineered Databricks PySpark and Spark SQL data pipelines for Azure AI Search indexing, designed entity resolution systems for ~300M transaction records, and deployed automated Power Automate workflows."
+      "description": "Constructed an enterprise ESG RAG chatbot over Databricks Spark SQL pipelines and authored a Thai/English name-canonicalization architecture for 300M transaction records. Delivered automated Office Script and Power Automate workflows."
     }
   ],
   "jsonLd": {
@@ -32,13 +32,6 @@
       "name": "Yuanta Securities Thailand"
     },
     "alumniOf": [
-      {
-        "@type": "Organization",
-        "name": "Chulalongkorn University",
-        "roleName": "Bachelor of Engineering in Computer Engineering",
-        "startDate": "2023-08",
-        "endDate": "2027-05"
-      },
       {
         "@type": "Organization",
         "name": "Yuanta Securities Thailand",
@@ -59,6 +52,13 @@
         "roleName": "AI Engineer & Automation Engineer",
         "startDate": "2026-06",
         "endDate": "2026-07"
+      },
+      {
+        "@type": "Organization",
+        "name": "Chulalongkorn University",
+        "roleName": "Bachelor of Engineering in Computer Engineering Student",
+        "startDate": "2023-08",
+        "endDate": "2027-05"
       }
     ]
   }
